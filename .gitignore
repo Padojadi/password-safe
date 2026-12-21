@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+*.sqlite
+*.sqlite-journal
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+desktop/release/
+*.AppImage
+*.dmg
+.password-safe/
+frontend/dist/
+backend/data/
